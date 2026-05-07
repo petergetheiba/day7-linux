@@ -1,0 +1,22 @@
+=== VETERINARY PIPELINE REPORT ===
+
+Total animals (excluding header):
+10
+
+Species breakdown:
+      4 cat
+      6 dog
+
+Status breakdown:
+      6 healthy
+      4 sick
+
+Heavy animals over 10kg:
+bella dog 12kg
+nala dog 18kg
+max dog 12kg
+simba dog 15kg
+bruno dog 22kg
+
+Average weight:
+10.1 kg
